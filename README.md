@@ -28,7 +28,7 @@ I'm interested in **full-stack development**, **business and system analysis**,
 
 ## Skills
 
-**Languages:** C++, C, Python, JavaScript, HTML/CSS, SQL (basic)  
-**Data & Backend:** pandas, scikit-learn, MongoDB, Node.js (basic)  
+**Languages:** C++, C, Python, JavaScript, HTML/CSS, SQL  
+**Data & Backend:** pandas, scikit-learn, MongoDB, Node.js  
 **Testing:** test case design, functional and end-to-end testing, UAT, Postman, Swagger, pytest  
 **Tools:** Ubuntu (Linux), Git, Claude Code, MCP
