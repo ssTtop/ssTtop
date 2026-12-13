@@ -16,9 +16,10 @@ I'm interested in **software quality (QA)**, **business and system analysis**, a
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**QA API Testing Portfolio**](https://github.com/ssTtop/qa-api-testing-portfolio) | Test plan, 18 test cases, 5 bug reports, a Postman collection and a pytest suite that GitHub Actions runs on every push | Postman, pytest, GitHub Actions |
 | [**CKD Risk Monitor**](https://github.com/ssTtop/ckd-risk-monitor) | BDI Hackathon 2026. I led the team: ranks hypertension patients for chronic kidney disease follow-up, with leakage-safe labels and a comparison of 6 models | Python, pandas, scikit-learn |
-| [**AI C++ Learning Platform**](https://playground.kkw-info.com/projects/project1/index.php) | NSC 2025 national finalist. A web platform that trains students for programming contests, with AI hints and a Q&A chatbot. My school uses it to train younger students | PHP, MySQL, Judge0, ChatGPT API |
-| **AI-Generated 3D Animated Shorts** | Directed AI coding agents to make vertical 3D cartoon history shorts in Thai and English | Claude Code, MCP, Remotion, three.js |
+| [**AI C++ Learning Platform**](https://github.com/ssTtop/ai-cpp-learning-platform) | NSC 2025 national finalist. A web platform that trains students for programming contests, with AI hints and a Q&A chatbot. My school uses it to train younger students ([live site](https://playground.kkw-info.com/projects/project1/index.php)) | PHP, MySQL, Judge0, ChatGPT API |
+| [**AI-Generated 3D Animated Shorts**](https://github.com/ssTtop/ai-3d-animated-shorts) | Directed AI coding agents to make vertical 3D cartoon history shorts in Thai and English | Claude Code, MCP, Remotion, three.js |
 | [**Stock Alert Bot**](https://github.com/ssTtop/stock-alert-bot) | Sends stock price and trend alerts to Discord, running free on GitHub Actions | Python, GitHub Actions |
 | [**TOI-Zero**](https://github.com/ssTtop/TOI-Zero) | C++ basics notes for students starting competitive programming | C++ |
 
@@ -26,5 +27,5 @@ I'm interested in **software quality (QA)**, **business and system analysis**, a
 
 **Languages:** C++, C, Python, JavaScript, HTML/CSS  
 **Data:** pandas, scikit-learn, MongoDB  
-**Testing:** test case design, functional and end-to-end testing, UAT, Postman, Swagger  
+**Testing:** test case design, functional and end-to-end testing, UAT, Postman, Swagger, pytest  
 **Tools:** Ubuntu (Linux), Git, Claude Code, MCP
