@@ -3,8 +3,8 @@
 First-year **Computer Engineering and Digital Technology (CEDT)** student at
 **Chulalongkorn University**, Bangkok.
 
-I'm interested in **software quality (QA)**, **business and system analysis**, and
-**AI-assisted software development**.
+I'm interested in **full-stack development**, **business and system analysis**,
+**software quality (QA)**, and **AI-assisted software development**.
 
 - 🧪 QA Tester Intern at Next Software (May 2026): designed test cases, ran
   functional to end-to-end tests on both the dev and UAT environments, and tested
