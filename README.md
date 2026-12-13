@@ -1,0 +1,30 @@
+# Hi, I'm Sorrayut Songviroon 👋
+
+First-year **Computer Engineering and Digital Technology (CEDT)** student at
+**Chulalongkorn University**, Bangkok.
+
+I'm interested in **software quality (QA)**, **business and system analysis**, and
+**AI-assisted software development**.
+
+- 🧪 QA Tester Intern at Next Software (May 2026): designed test cases, ran
+  functional to end-to-end tests on both the dev and UAT environments, and tested
+  REST APIs with Postman and Swagger
+- 🏆 POSN Computer Olympiad (Camp 2) · NSC 2025 national finalist
+- 👨‍🏫 C++ tutor
+
+## Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**CKD Risk Monitor**](https://github.com/ssTtop/ckd-risk-monitor) | BDI Hackathon 2026. I led the team: ranks hypertension patients for chronic kidney disease follow-up, with leakage-safe labels and a comparison of 6 models | Python, pandas, scikit-learn |
+| [**AI C++ Learning Platform**](https://playground.kkw-info.com/projects/project1/index.php) | NSC 2025 national finalist. A web platform that trains students for programming contests, with AI hints and a Q&A chatbot. My school uses it to train younger students | PHP, MySQL, Judge0, ChatGPT API |
+| **AI-Generated 3D Animated Shorts** | Directed AI coding agents to make vertical 3D cartoon history shorts in Thai and English | Claude Code, MCP, Remotion, three.js |
+| [**Stock Alert Bot**](https://github.com/ssTtop/stock-alert-bot) | Sends stock price and trend alerts to Discord, running free on GitHub Actions | Python, GitHub Actions |
+| [**TOI-Zero**](https://github.com/ssTtop/TOI-Zero) | C++ basics notes for students starting competitive programming | C++ |
+
+## Skills
+
+**Languages:** C++, C, Python, JavaScript, HTML/CSS  
+**Data:** pandas, scikit-learn, MongoDB  
+**Testing:** test case design, functional and end-to-end testing, UAT, Postman, Swagger  
+**Tools:** Ubuntu (Linux), Git, Claude Code, MCP
