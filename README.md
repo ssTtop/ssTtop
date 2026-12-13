@@ -12,6 +12,7 @@ I'm interested in **full-stack development**, **business and system analysis**,
 - 🏆 NSC 2025 national finalist
 - 🎓 POSN Computer Olympiad: completed Camp 2
 - 🎓 POSN Mathematics Olympiad: completed Camp 1
+- 🚩 Computing Fair 2025 (Khon Kaen University): Capture the Flag, honorable mention
 - 👨‍🏫 C++ tutor
 
 ## Projects
@@ -27,7 +28,7 @@ I'm interested in **full-stack development**, **business and system analysis**,
 
 ## Skills
 
-**Languages:** C++, C, Python, JavaScript, HTML/CSS  
-**Data:** pandas, scikit-learn, MongoDB  
+**Languages:** C++, C, Python, JavaScript, HTML/CSS, SQL (basic)  
+**Data & Backend:** pandas, scikit-learn, MongoDB, Node.js (basic)  
 **Testing:** test case design, functional and end-to-end testing, UAT, Postman, Swagger, pytest  
 **Tools:** Ubuntu (Linux), Git, Claude Code, MCP
