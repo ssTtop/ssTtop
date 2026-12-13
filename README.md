@@ -9,7 +9,8 @@ I'm interested in **software quality (QA)**, **business and system analysis**, a
 - 🧪 QA Tester Intern at Next Software (May 2026): designed test cases, ran
   functional to end-to-end tests on both the dev and UAT environments, and tested
   REST APIs with Postman and Swagger
-- 🏆 POSN Computer Olympiad (Camp 2) · NSC 2025 national finalist
+- 🏆 NSC 2025 national finalist
+- 🥇 POSN Computer Olympiad (Camp 2) · POSN Mathematics Olympiad (Camp 1)
 - 👨‍🏫 C++ tutor
 
 ## Projects
