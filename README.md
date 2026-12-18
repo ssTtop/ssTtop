@@ -20,8 +20,8 @@ I'm interested in **full-stack development**, **business and system analysis**,
 | Project | What it is | Stack |
 |---|---|---|
 | [**My QA Testing Work**](https://github.com/ssTtop/qa-api-testing-portfolio) | What I tested as a QA intern, how I tested it, and how I write test cases: permissions, approvals, Excel import, APIs, reports and full end-to-end flows | Postman, Swagger, Google Sheets |
-| [**CKD Risk Monitor**](https://github.com/ssTtop/ckd-risk-monitor) | BDI Hackathon 2026. I led the team: ranks hypertension patients for chronic kidney disease follow-up, with leakage-safe labels and a comparison of 6 models | Python, pandas, scikit-learn |
 | [**AI C++ Learning Platform**](https://github.com/ssTtop/ai-cpp-learning-platform) | NSC 2025 national finalist. A web platform that trains students for programming contests, with AI hints and a Q&A chatbot. My school uses it to train younger students ([live site](https://playground.kkw-info.com/projects/project1/index.php)) | PHP, MySQL, Judge0, ChatGPT API |
+| [**CKD Risk Monitor**](https://github.com/ssTtop/ckd-risk-monitor) | BDI Hackathon 2026. I led the team: ranks hypertension patients for chronic kidney disease follow-up, with leakage-safe labels and a comparison of 6 models | Python, pandas, scikit-learn |
 | [**AI-Generated 3D Animated Shorts**](https://github.com/ssTtop/ai-3d-animated-shorts) | Directed AI coding agents to make vertical 3D cartoon history shorts in Thai and English | Claude Code, MCP, Remotion, three.js |
 | [**Stock Alert Bot**](https://github.com/ssTtop/stock-alert-bot) | Sends stock price and trend alerts to Discord, running free on GitHub Actions | Python, GitHub Actions |
 | [**TOI-Zero**](https://github.com/ssTtop/TOI-Zero) | C++ basics notes for students starting competitive programming | C++ |
